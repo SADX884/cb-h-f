@@ -1,0 +1,4 @@
+# ⚠️ لا ترفع ملف config.js على GitHub أبدًا!
+config.js
+.env
+*.env
